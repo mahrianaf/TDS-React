@@ -1,0 +1,142 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Café Expresso",
+      "preco": 6,
+      "categoria": "Bebidas"
+    },
+    {
+      "id": "2",
+      "nome": "Cappuccino Especial",
+      "preco": 8,
+      "categoria": "Bebidas"
+    },
+    {
+      "id": "3",
+      "nome": "Bolo Red Velvet",
+      "preco": 18,
+      "categoria": "Doces"
+    },
+    {
+      "id": "4",
+      "nome": "Croissant Francês",
+      "preco": 9.5,
+      "categoria": "Salgados"
+    },
+    {
+      "id": "5",
+      "nome": "Panquecas com Mel",
+      "preco": 12,
+      "categoria": "Doces"
+    },
+    {
+      "id": "6",
+      "nome": "Cupcakes",
+      "preco": 10,
+      "categoria": "Doces"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "3883",
+      "cliente": "mary",
+      "email": "mary@gmail.com",
+      "produtos": [
+        {
+          "nome": "Cupcakes",
+          "quantidade": 1,
+          "preco": 10
+        },
+        {
+          "nome": "Cappuccino",
+          "quantidade": 1,
+          "preco": 8
+        }
+      ],
+      "total": 18,
+      "status": "Em preparo",
+      "data": "2026-02-03"
+    },
+    {
+      "id": "73bd",
+      "cliente": "jose",
+      "email": "jose@gmail.com",
+      "produtos": [
+        {
+          "nome": "Cupcakes",
+          "quantidade": 1,
+          "preco": 10
+        },
+        {
+          "nome": "Cupcakes",
+          "quantidade": 1,
+          "preco": 10
+        }
+      ],
+      "total": 20,
+      "status": "Em preparo",
+      "data": "2026-02-03"
+    },
+    {
+      "id": "4461",
+      "cliente": "Laura",
+      "email": "laura@gmail.com",
+      "produtos": [
+        {
+          "nome": "Cupcakes",
+          "quantidade": 1,
+          "preco": 10
+        },
+        {
+          "nome": "Cupcakes",
+          "quantidade": 1,
+          "preco": 10
+        }
+      ],
+      "total": 20,
+      "status": "Em preparo",
+      "data": "2026-02-03"
+    },
+    {
+      "id": "e048",
+      "cliente": "bruna",
+      "email": "anny@gmail.com",
+      "produtos": [
+        {
+          "nome": "Cappuccino",
+          "quantidade": 1,
+          "preco": 8
+        },
+        {
+          "nome": "Croissant",
+          "quantidade": 1,
+          "preco": 9.5
+        }
+      ],
+      "total": 17.5,
+      "status": "Em preparo",
+      "data": "2026-02-03"
+    },
+    {
+      "id": "14e1",
+      "cliente": "artur",
+      "email": "artur@gmail.com",
+      "produtos": [
+        {
+          "nome": "Cupcakes",
+          "quantidade": 1,
+          "preco": 10
+        },
+        {
+          "nome": "Bolo Red Velvet",
+          "quantidade": 1,
+          "preco": 18
+        }
+      ],
+      "total": 28,
+      "status": "Em preparo",
+      "data": "2026-02-03"
+    }
+  ]
+}
