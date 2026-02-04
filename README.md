@@ -1,16 +1,30 @@
-# React + Vite
+  # TECNOLOGIAS PARA DESENVOLVIMENTO DE SISTEMAS
+  # Aplicação Frontend utilizando React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+O segundo trabalho da disciplina de TDS tem o objetivo de desenvolver uma aplicação frontend com as tecnologias e requisitos do trabalho anterior e utilizar o React. Logo, o HTML do trabalho anterior foi componentizado para atender aos requisitos da nova tecnologia.
 
-Currently, two official plugins are available:
+## TECNOLOGIAS UTILIZADAS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-HTML: Estruturação do projeto
+-CSS: Estilização da estrutura de interface
+-JS: Lógica de adição e renderização do carrinho de compras
+-Git/GitHub: Organização das versões do projeto
+-Bootstrap: Adição de Ícones 
+-React: Componentização, CSS dinâmico/modules e simulação da API
 
-## React Compiler
+## REQUISITOS ATENDIDOS
+-Componentes: Formulario, Home, Navbar, Produtos, Servicos e Tabela
+-Eventos: onClick, onSubmit, onChange, onMouseOver (juntos em Formulario)
+-Importação de imagens
+-Variáveis useState: usuario(objeto), carrinhoItens(array) e mostrarFormulario(booleano)
+-Renderização condicional com useState (em Formulario)
+-Props: titulo(variável comum), carrinhoItens(state) e enviarSolicitacao(função)
+-Reuso de componentes através do loop (.map)
+-Formulário: text, email, tel, checkbox, select e date
+-CSS dinâmico/modules
+-Requisições HTTP (useEffect, Fetch API)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## COMANDOS PARA EXECUÇÃO
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- npm run dev (para rodar o projeto)
+- npm run server (para rodar o servidor)
