@@ -1,11 +1,12 @@
 import React from "react";
 
-import cupcakesImg from "./assets/cupcakes2.jpg";
-import boloImg from "./assets/bolo-red-velvet.jpg";
-import expressoImg from "./assets/expresso.jpg";
-import cappuccinoImg from "./assets/cappuccino.jpg";
-import croissantsImg from "./assets/croissants.jpg";
-import panquecaImg from "./assets/panqueca.jpg";
+import cupcakesImg from "../assets/cupcakes2.jpg";
+import boloImg from "../assets/bolo-red-velvet.jpg";
+import expressoImg from "../assets/expresso.jpg";
+import cappuccinoImg from "../assets/cappuccino.jpg";
+import croissantsImg from "../assets/croissants.jpg";
+import panquecaImg from "../assets/panqueca.jpg";
+
 
 const Produtos = (props) => {
   const titulo = "Cardápio Dolce Vita";

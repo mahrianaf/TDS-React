@@ -1,6 +1,6 @@
 import React from "react";
-import cafeImg from "./assets/coffee-img.png"; 
-import styles from "./css/home.module.css";    
+import cafeImg from "../assets/coffee-img.png"; 
+import styles from "./Home.module.css";
 
 const Home = (props) => {
   const info = { titulo: "Sobre Nós" };
@@ -16,8 +16,9 @@ const Home = (props) => {
         <div className="content">
 
           <h4 className="home-title">
-            Bem-vindo(a) {props.nomeInput} à melhor cafeteria da região
-          </h4>
+            Bem-vindo(a) {props.nomeInput} <br/>à melhor cafeteria da região
+            </h4>
+
 
           <p className="home-subtitle">
             Experimente o sabor que desperta o seu código!

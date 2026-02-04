@@ -30,8 +30,17 @@
 
 /* Contêiner principal da navbar */
 .navbar {
-    background-color: darkgray;
+    background-color: black;
 }
+
+.minha-navbar {
+    background-color: black;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 900 !important;
+}
+
 
 .minha-navbar .navbar-logo {
     font-size: 1.5rem;
@@ -39,6 +48,11 @@
     font-weight: bold;
     transition: color 0.3s;
 }
+
+.badge {
+    font-size: 12.5px !important;
+}
+
 
 .minha-navbar .navbar-brand:hover {
     color: white;
@@ -149,10 +163,6 @@
     text-align: left;
     width: 100%; /*adicionado no trabalho2*/
 }
-/*
-.body, #services, .about, .table{
-    width: 115.2%; 
-}*/
 
 h6{
     color: rgb(203, 191, 191);
@@ -645,7 +655,7 @@ h1.text-center {
 
 
 
-/*css dinamico*/
+/*css dinâmico*/
 .navbar-destaque {
   background-color: #484849 !important;
   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
@@ -654,7 +664,7 @@ h1.text-center {
 
 /* Botão padrão do site (home, cardápio, etc.) */
 .btn {
-    background-color: rgb(146, 44, 44); /* marrom */
+    background-color: rgb(146, 44, 44);
     color: white;
     border: none;
     font-weight: bold;

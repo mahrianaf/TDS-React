@@ -39,104 +39,24 @@
   ],
   "pedidos": [
     {
-      "id": "3883",
-      "cliente": "mary",
-      "email": "mary@gmail.com",
-      "produtos": [
-        {
-          "nome": "Cupcakes",
-          "quantidade": 1,
-          "preco": 10
-        },
-        {
-          "nome": "Cappuccino",
-          "quantidade": 1,
-          "preco": 8
-        }
-      ],
-      "total": 18,
-      "status": "Em preparo",
-      "data": "2026-02-03"
-    },
-    {
-      "id": "73bd",
-      "cliente": "jose",
-      "email": "jose@gmail.com",
-      "produtos": [
-        {
-          "nome": "Cupcakes",
-          "quantidade": 1,
-          "preco": 10
-        },
-        {
-          "nome": "Cupcakes",
-          "quantidade": 1,
-          "preco": 10
-        }
-      ],
-      "total": 20,
-      "status": "Em preparo",
-      "data": "2026-02-03"
-    },
-    {
-      "id": "4461",
-      "cliente": "Laura",
-      "email": "laura@gmail.com",
-      "produtos": [
-        {
-          "nome": "Cupcakes",
-          "quantidade": 1,
-          "preco": 10
-        },
-        {
-          "nome": "Cupcakes",
-          "quantidade": 1,
-          "preco": 10
-        }
-      ],
-      "total": 20,
-      "status": "Em preparo",
-      "data": "2026-02-03"
-    },
-    {
-      "id": "e048",
+      "id": "6f19",
       "cliente": "bruna",
-      "email": "anny@gmail.com",
+      "email": "bruna@gmail.com",
       "produtos": [
-        {
-          "nome": "Cappuccino",
-          "quantidade": 1,
-          "preco": 8
-        },
-        {
-          "nome": "Croissant",
-          "quantidade": 1,
-          "preco": 9.5
-        }
-      ],
-      "total": 17.5,
-      "status": "Em preparo",
-      "data": "2026-02-03"
-    },
-    {
-      "id": "14e1",
-      "cliente": "artur",
-      "email": "artur@gmail.com",
-      "produtos": [
-        {
-          "nome": "Cupcakes",
-          "quantidade": 1,
-          "preco": 10
-        },
         {
           "nome": "Bolo Red Velvet",
           "quantidade": 1,
           "preco": 18
+        },
+        {
+          "nome": "Café Expresso",
+          "quantidade": 1,
+          "preco": 6
         }
       ],
-      "total": 28,
+      "total": 24,
       "status": "Em preparo",
-      "data": "2026-02-03"
+      "data": "2026-02-04"
     }
   ]
 }
